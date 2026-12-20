@@ -1,2 +1,2 @@
-# github-resources
+# GitHub Resources
 My compilations for proper GitHub usage.
